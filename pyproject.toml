@@ -1,0 +1,9 @@
+[project]
+name = "my-qc-tool2"
+version = "0.1.0"
+description = "QC data analysis for essential oils"
+requires-python = ">=3.10"
+dependencies = ["pandas", "matplotlib", "seaborn"]
+
+[project.scripts]
+qc-analyze = "qc_tool.analyze:main"
